@@ -1,0 +1,12 @@
+{
+  "title": "The Signal — fictional demo",
+  "duration_seconds": 60,
+  "visual_style": "Vertical 9:16 cinematic realism, muted blue and amber lighting",
+  "continuity": "A fictional radio operator wearing a dark jacket, in a compact analog recording room. Keep the wardrobe and room layout consistent",
+  "shots": [
+    {"id": "01", "seconds": 15, "description": "Wide establishing shot of the operator at the desk as a radio crackles"},
+    {"id": "02", "seconds": 15, "description": "Close-up of an illuminated frequency dial while a faint melody plays"},
+    {"id": "03", "seconds": 15, "description": "Over-the-shoulder shot as the operator writes the frequency in a notebook"},
+    {"id": "04", "seconds": 15, "description": "Slow push-in as the radio goes silent and a red indicator turns on"}
+  ]
+}
